@@ -1,0 +1,2 @@
+# FAROOQ IFT542 ASSIGNMENT
+Assessment for IFT542
